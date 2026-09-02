@@ -90,9 +90,4 @@
         android:text="@string/bookmark"
         tools:ignore="RtHardcoded" />
 
-
-
-
-
-
 </RelativeLayout>
